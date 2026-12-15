@@ -1,0 +1,29 @@
+{
+  "title": "UK hospital car parking prices (Visiting Hospitals)",
+  "upload_type": "dataset",
+  "description": "<p>An open dataset of visitor car parking prices and free parking rules (Blue Badge holders, carers, frequent visitors) at UK hospitals, one row per hospital. Compiled from each hospital's own published price list and rechecked monthly by Visiting Hospitals.</p><p>Full guide and download: <a href=\"https://visitinghospitals.com/data\">visitinghospitals.com/data</a></p><p>This is an independent guide and is not part of the NHS.</p>",
+  "creators": [
+    {
+      "name": "Visiting Hospitals"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "hospital parking",
+    "car parking charges",
+    "NHS",
+    "UK",
+    "hospital visitors",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://visitinghospitals.com/data",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "identifier": "https://visitinghospitals.com",
+      "relation": "isSupplementTo"
+    }
+  ]
+}
